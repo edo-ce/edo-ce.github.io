@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-10-1 15:59:00-0400
+date: 2026-12-19 10:00:00-0400
 inline: true
 related_posts: false
 ---
 
-I'll start to work as a research assistant at [RIKEN](https://grp.riken.jp/en/) :robot: in Kyoto, under the supervision of Professor [Koichiro Yoshino](https://www.pomdp.net/)!
+Our paper [Seeing Isn't Resolving: Visual and Linguistic Disambiguation with Conversational Grounding](https://arxiv.org/abs/2611.21183) has been accepted to [EACL 2027](https://2027.eacl.org/) :classical_building:!
