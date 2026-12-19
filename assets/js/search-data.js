@@ -43,14 +43,14 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather.html";
-            },},{id: "news-i-ll-be-joining-the-mediterranean-machine-learning-summer-school-in-split-croatia-palm-tree",
-          title: 'I’ll be joining the Mediterranean Machine Learning Summer School in Split, Croatia :palm_tree:!...',
+            },},{id: "news-i-ve-started-my-phd-at-the-university-of-trento-under-the-supervision-of-professor-giuseppe-riccardi-mortar-board",
+          title: 'I’ve started my PhD at the University of Trento, under the supervision of...',
           description: "",
-          section: "News",},{id: "news-i-ll-start-to-work-as-a-research-assistant-at-riken-robot-in-kyoto-under-the-supervision-of-professor-koichiro-yoshino",
-          title: 'I’ll start to work as a research assistant at RIKEN :robot: in Kyoto,...',
+          section: "News",},{id: "news-our-paper-seeing-isn-t-resolving-visual-and-linguistic-disambiguation-with-conversational-grounding-has-been-accepted-to-eacl-2027-classical-building",
+          title: 'Our paper Seeing Isn’t Resolving: Visual and Linguistic Disambiguation with Conversational Grounding has...',
           description: "",
-          section: "News",},{id: "news-i-ll-be-part-of-the-local-organizing-team-for-the-iwsds-2026-workshop-in-trento-mountain-snow",
-          title: 'I’ll be part of the local organizing team for the IWSDS 2026 workshop...',
+          section: "News",},{id: "news-with-ai-safety-for-italy-ais4i-we-re-launching-the-first-edition-of-our-mentorship-program-for-winter-2026-27-seedling",
+          title: 'With AI Safety for Italy (AIS4I) we’re launching the first edition of our...',
           description: "",
           section: "News",},{
         id: 'social-email',
